@@ -7,8 +7,8 @@ inherit module update-rc.d
 SRC_URI = "git://github.com/cu-ecen-aeld/assignments-3-and-later-ryed5569.git;protocol=ssh;branch=master"
 
 PV = "1.0+git${SRCPV}"
-SRCREV = "${AUTOREV}"
-#SRCREV = "e586468f8b3e33954ebcba8d377429a6214949d0"
+#SRCREV = "${AUTOREV}"
+SRCREV = "bf370ccd1f90abcd72568cd62ab51c32a56b9dbe"
 
 
 S = "${WORKDIR}/git/aesd-char-driver"
